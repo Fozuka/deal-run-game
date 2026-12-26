@@ -11,7 +11,7 @@
   <div class="app-shell">
     <header class="topbar">
       <button class="brand brand-button" id="homeLogo" aria-label="На главный экран"><span class="brand-mark">✦</span><span>DEAL RUN</span></button>
-      <div class="topbar-right"><span class="attempts" id="attemptsLabel">Попыток: 3</span><button class="icon-btn" id="soundBtn" aria-label="Звук">🔊</button></div>
+      <div class="topbar-right"><span class="attempts" id="attemptsLabel">Демо-режим</span><button class="icon-btn" id="soundBtn" aria-label="Звук">🔊</button></div>
     </header>
 
     <main>
@@ -20,7 +20,7 @@
           <span class="eyebrow">МАГАЗИННЫЙ ROGUELITE</span>
           <h1>Собери корзину.<br><em>Поймай редкий дроп.</em></h1>
           <p>Пять случайных предложений, один бюджет и цель, которую нужно закрыть до конца забега.</p>
-          <div class="feature-row"><div><b>5</b><span>карточек</span></div><div><b>10</b><span>профилей целей</span></div><div><b>1</b><span>попытка</span></div></div><div class="profile-strip"><div><span>ТВОЙ ПРОГРЕСС</span><strong id="profileLevel">Уровень 1</strong></div><div class="profile-xp"><i id="profileXpMeter"></i></div><b id="profileXpText">0 XP</b><button class="collection-link" id="collectionBtn">Коллекция</button></div>
+          <div class="feature-row"><div><b>5</b><span>карточек</span></div><div><b>7</b><span>типов целей</span></div><div><b>∞</b><span>забегов</span></div></div><div class="profile-strip"><div><span>ТВОЙ ПРОГРЕСС</span><strong id="profileLevel">Уровень 1</strong></div><div class="profile-xp"><i id="profileXpMeter"></i></div><b id="profileXpText">0 XP</b><button class="collection-link" id="collectionBtn">Коллекция</button></div>
           <button class="primary-btn large" id="startBtn">Начать забег <span>→</span></button>
           <div class="fine-print">Демо-режим · без реальных платежей · шансы прозрачны</div>
         </div>
@@ -30,8 +30,8 @@
       <section id="gameScreen" class="screen game-screen hidden">
         <div class="run-head"><div><span class="eyebrow">ЗАБЕГ <span id="runNumber">#001</span></span><h2 id="missionTitle">Собери 3 мандарина</h2><p id="missionHint">Закрой цель или набери нужное число очков.</p></div><div class="level-chip"><span>УРОВЕНЬ</span><b id="levelText">1</b></div></div>
         <div class="stats-grid"><div class="stat-box"><span>БЮДЖЕТ</span><strong id="budgetText">1 500 ₽</strong><div class="meter"><i id="budgetMeter"></i></div></div><div class="stat-box"><span>ОЧКИ</span><strong id="scoreText">0</strong><div class="meter purple"><i id="scoreMeter"></i></div></div><div class="stat-box"><span>РЕРОЛЛ</span><strong id="rerollText">35 ₽</strong><span class="stat-note">Цена растёт после каждого реролла</span></div></div>
-        <div class="goal-panel"><div class="goal-icon">◎</div><div class="goal-main"><span>ЦЕЛЬ ЗАБЕГА</span><strong id="goalText">Найди 3 мандарина</strong><div class="goal-progress"><i id="goalMeter"></i></div></div><div class="goal-value" id="goalProgressText">0 / 3</div></div>
-        <div class="market-head"><div><span class="eyebrow">ПОЛКА ПРЕДЛОЖЕНИЙ</span><h3>Выбери одну карточку</h3></div><div class="market-actions"><button class="glossary-btn" id="glossaryBtn">▦ Глоссарий</button><span class="cards-left" id="cardsLeft">5 карточек</span></div></div>
+        <div class="goal-panel" id="goalPanel"><div class="goal-icon">◎</div><div class="goal-main"><span>ЦЕЛЬ ЗАБЕГА</span><strong id="goalText">Найди 3 мандарина</strong><div class="goal-progress"><i id="goalMeter"></i></div></div><div class="goal-value" id="goalProgressText">0 / 3</div></div>
+        <div class="market-head"><div><span class="eyebrow">ПОЛКА ПРЕДЛОЖЕНИЙ</span><h3>Выбирай товары из пяти карточек</h3></div><div class="market-actions"><button class="glossary-btn" id="glossaryBtn">▦ Глоссарий</button><span class="cards-left" id="cardsLeft">5 карточек</span></div></div>
         <div class="cards" id="cards"></div>
         <div class="bottom-row"><div class="combo" id="comboText">Комбо не начато</div></div>
         <div class="log" id="log" aria-live="polite"></div>
@@ -46,6 +46,7 @@
   <script src="script.js"></script>
 </body>
 </html>
+
 
 
 
